@@ -1,0 +1,63 @@
+# ---------- Terraform ----------
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+*.tfplan.*
+tfplan
+tfplan.*
+crash.log
+crash.*.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+.terraformrc
+terraform.rc
+
+# Backend config files carry the state bucket name (account-specific)
+backend.hcl
+*.hcl.backend
+
+# Variable files that may contain secrets
+terraform.tfvars
+*.auto.tfvars
+*.tfvars
+!*.tfvars.example
+
+# ---------- Keys & credentials ----------
+*.pem
+*.key
+*.p8
+*.ppk
+*.cer
+*.crt
+*.csr
+id_rsa*
+id_ed25519*
+*.jks
+*.keystore
+.aws/
+.aws-credentials
+.env
+.env.*
+!.env.example
+
+# ---------- Ansible ----------
+ansible/vault-pass*
+*.vault
+ansible/inventory/*.ini
+ansible/inventory/*.yaml
+
+# ---------- Tailscale / misc secrets ----------
+tailscale-authkey*
+*tailscale*key*
+
+# ---------- Editors & OS ----------
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
