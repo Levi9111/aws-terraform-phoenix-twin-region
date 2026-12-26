@@ -1,0 +1,21 @@
+# Phase 0 - Step 1 - tool versions
+date: 2026-12-25T17:47:31Z
+host: fedora
+
+Terraform v1.17.3
+on linux_amd64
+
+aws-cli/2.36.0 Python/3.14.6 Linux/7.1.8-200.fc44.x86_64 source/x86_64.fedora.44
+git version 2.55.0
+gh version 2.97.0 (2026-07-31)
+https://github.com/cli/cli/releases/tag/v2.97.0
+ansible [core 2.20.12]
+  config file = /etc/ansible/ansible.cfg
+  configured module search path = ['/home/levi9111/.ansible/plugins/modules', '/usr/share/ansible/plugins/modules']
+  ansible python module location = /usr/lib/python3.14/site-packages/ansible
+  ansible collection location = /home/levi9111/.ansible/collections:/usr/share/ansible/collections
+  executable location = /usr/bin/ansible
+  python version = 3.14.6 (main, Jun 11 2026, 00:00:00) [GCC 16.1.1 20260515 (Red Hat 16.1.1-2)] (/usr/bin/python3)
+  jinja version = 3.1.6
+  pyyaml version = 6.0.3 (with libyaml v0.2.5)
+3.4.17
