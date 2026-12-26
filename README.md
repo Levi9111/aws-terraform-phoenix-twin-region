@@ -1,8 +1,3 @@
-# Full README — paste this into your editor
-
-Open `README.md` in your editor (e.g. `nano README.md` or `code README.md` or whatever you use), select all (`Ctrl+A`), delete, and paste this:
-
-````markdown
 # AWS-Terraform-Phoenix-Twin-Region
 
 ## Why this name
@@ -76,6 +71,7 @@ sudo dnf install -y terraform awscli2 git gh ansible unzip pipx
 pipx ensurepath
 pipx install checkov
 ```
+
 ````
 
 Open a new terminal, then check with `terraform version`, `aws --version`, `ansible --version` and `checkov --version`.
@@ -281,9 +277,4 @@ docs/  (architecture, runbook, drills, lessons-learned)
 **Headline:** "AWS-Terraform-Phoenix-Twin-Region: I can destroy my two-cluster platform and rebuild it from code." Add the measured rebuild time once you have it.
 
 Show the architecture diagram, a pull request with its plan, a blocked insecure change, the drift drill and Grafana.
-
-Write resume bullets only after building, and include only what you actually did.
-
-```
-
-```
+````
